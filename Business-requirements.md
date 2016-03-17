@@ -1,4 +1,4 @@
-- Every table of the restaurant has its own price per half an hour.
+1. Every table of the restaurant has its own price per half an hour.
 - Every client must provide first name, surnname and contact phone.
 - Every client can reserve only one table for a certain time.
 - Checking available tables at the restaurant on a specific date and time.
